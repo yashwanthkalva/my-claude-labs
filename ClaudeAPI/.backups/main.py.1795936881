@@ -1,0 +1,2 @@
+def greeing():
+    print("Hi there")
